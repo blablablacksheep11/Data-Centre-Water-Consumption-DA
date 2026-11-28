@@ -1,0 +1,211 @@
+Year,State,Water_consumption_per_capita_per_day (l/cap/d)
+2008,Johor,207
+2009,Johor,205
+2010,Johor,218
+2011,Johor,216
+2012,Johor,221
+2013,Johor,223
+2014,Johor,220
+2015,Johor,211
+2016,Johor,201
+2017,Johor,200
+2018,Johor,
+2019,Johor,
+2020,Johor,
+2021,Johor,
+2022,Johor,216
+2008,Kedah,236
+2009,Kedah,231
+2010,Kedah,222
+2011,Kedah,226
+2012,Kedah,226
+2013,Kedah,225
+2014,Kedah,229
+2015,Kedah,223
+2016,Kedah,223
+2017,Kedah,217
+2018,Kedah,
+2019,Kedah,
+2020,Kedah,
+2021,Kedah,
+2022,Kedah,258
+2008,Kelantan,142
+2009,Kelantan,137
+2010,Kelantan,145
+2011,Kelantan,137
+2012,Kelantan,136
+2013,Kelantan,140
+2014,Kelantan,147
+2015,Kelantan,146
+2016,Kelantan,144
+2017,Kelantan,141
+2018,Kelantan,
+2019,Kelantan,
+2020,Kelantan,
+2021,Kelantan,
+2022,Kelantan,89
+2008,Melaka,268
+2009,Melaka,225
+2010,Melaka,231
+2011,Melaka,233
+2012,Melaka,237
+2013,Melaka,237
+2014,Melaka,234
+2015,Melaka,235
+2016,Melaka,234
+2017,Melaka,228
+2018,Melaka,
+2019,Melaka,
+2020,Melaka,
+2021,Melaka,
+2022,Melaka,226
+2008,Negeri Sembilan,239
+2009,Negeri Sembilan,215
+2010,Negeri Sembilan,223
+2011,Negeri Sembilan,227
+2012,Negeri Sembilan,227
+2013,Negeri Sembilan,227
+2014,Negeri Sembilan,223
+2015,Negeri Sembilan,226
+2016,Negeri Sembilan,229
+2017,Negeri Sembilan,222
+2018,Negeri Sembilan,
+2019,Negeri Sembilan,
+2020,Negeri Sembilan,
+2021,Negeri Sembilan,
+2022,Negeri Sembilan,254
+2008,Pahang,228
+2009,Pahang,183
+2010,Pahang,175
+2011,Pahang,186
+2012,Pahang,186
+2013,Pahang,189
+2014,Pahang,187
+2015,Pahang,187
+2016,Pahang,202
+2017,Pahang,190
+2018,Pahang,
+2019,Pahang,
+2020,Pahang,
+2021,Pahang,
+2022,Pahang,239
+2008,Perak,218
+2009,Perak,222
+2010,Perak,228
+2011,Perak,230
+2012,Perak,237
+2013,Perak,234
+2014,Perak,239
+2015,Perak,236
+2016,Perak,235
+2017,Perak,227
+2018,Perak,
+2019,Perak,
+2020,Perak,
+2021,Perak,
+2022,Perak,277
+2008,Perlis,229
+2009,Perlis,205
+2010,Perlis,257
+2011,Perlis,247
+2012,Perlis,241
+2013,Perlis,242
+2014,Perlis,258
+2015,Perlis,249
+2016,Perlis,259
+2017,Perlis,245
+2018,Perlis,
+2019,Perlis,
+2020,Perlis,
+2021,Perlis,
+2022,Perlis,276
+2008,Pulau Pinang,285
+2009,Pulau Pinang,286
+2010,Pulau Pinang,291
+2011,Pulau Pinang,285
+2012,Pulau Pinang,294
+2013,Pulau Pinang,296
+2014,Pulau Pinang,293
+2015,Pulau Pinang,291
+2016,Pulau Pinang,290
+2017,Pulau Pinang,277
+2018,Pulau Pinang,
+2019,Pulau Pinang,
+2020,Pulau Pinang,
+2021,Pulau Pinang,
+2022,Pulau Pinang,307
+2008,Selangor,234
+2009,Selangor,235
+2010,Selangor,239
+2011,Selangor,230
+2012,Selangor,235
+2013,Selangor,235
+2014,Selangor,231
+2015,Selangor,234
+2016,Selangor,234
+2017,Selangor,222
+2018,Selangor,
+2019,Selangor,
+2020,Selangor,
+2021,Selangor,
+2022,Selangor,245
+2008,Terengganu,189
+2009,Terengganu,192
+2010,Terengganu,212
+2011,Terengganu,207
+2012,Terengganu,205
+2013,Terengganu,211
+2014,Terengganu,216
+2015,Terengganu,214
+2016,Terengganu,215
+2017,Terengganu,204
+2018,Terengganu,
+2019,Terengganu,
+2020,Terengganu,
+2021,Terengganu,
+2022,Terengganu,241
+2008,Sabah,106
+2009,Sabah,129
+2010,Sabah,85
+2011,Sabah,107
+2012,Sabah,115
+2013,Sabah,109
+2014,Sabah,114
+2015,Sabah,109
+2016,Sabah,115
+2017,Sabah,108
+2018,Sabah,
+2019,Sabah,
+2020,Sabah,
+2021,Sabah,
+2022,Sabah,
+2008,Sarawak,129
+2009,Sarawak,133
+2010,Sarawak,188
+2011,Sarawak,188
+2012,Sarawak,175
+2013,Sarawak,168
+2014,Sarawak,173
+2015,Sarawak,172
+2016,Sarawak,168
+2017,Sarawak,165
+2018,Sarawak,
+2019,Sarawak,
+2020,Sarawak,
+2021,Sarawak,
+2022,Sarawak,
+2008,W.P. Labuan,225
+2009,W.P. Labuan,205
+2010,W.P. Labuan,207
+2011,W.P. Labuan,219
+2012,W.P. Labuan,164
+2013,W.P. Labuan,167
+2014,W.P. Labuan,170
+2015,W.P. Labuan,168
+2016,W.P. Labuan,165
+2017,W.P. Labuan,161
+2018,W.P. Labuan,
+2019,W.P. Labuan,
+2020,W.P. Labuan,
+2021,W.P. Labuan,
+2022,W.P. Labuan,196
